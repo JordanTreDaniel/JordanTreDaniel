@@ -24,6 +24,5 @@ TypeScript · Python · Next.js · NestJS · PostgreSQL · Cloudflare · GCP · 
 
 ## Contact
 
-- christleyjordan@gmail.com
 - 832-324-9066
 - [jordanchristley.com](https://jordanchristley.com)
